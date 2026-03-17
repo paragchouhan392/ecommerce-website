@@ -9,7 +9,7 @@ export default function HomePage() {
       productId: id,
     });
 
-    //alert("Added to cart");
+    alert("Added to cart");
   };
 
   const [products, setProducts] = useState([]);
